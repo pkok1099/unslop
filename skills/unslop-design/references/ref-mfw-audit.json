@@ -1,0 +1,990 @@
+{
+  "tool": "web-audit.mjs",
+  "version": "1.0.0",
+  "url": "https://motherfuckingwebsite.com/",
+  "auditedAt": "2026-12-04T23:59:51.389Z",
+  "valid": true,
+  "invalidReasons": [],
+  "viewports": [
+    {
+      "label": "390px",
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 1,
+      "device": null,
+      "safeArea": null,
+      "safeAreaNote": null,
+      "httpStatus": 200,
+      "httpOk": true,
+      "overflow": {
+        "horizontal": false,
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowPx": 0
+      },
+      "hasViewportMeta": true,
+      "viewportMetaContent": "width=device-width, initial-scale=1",
+      "census": {
+        "fontSizes": [
+          {
+            "value": "16px",
+            "count": 21
+          },
+          {
+            "value": "24px",
+            "count": 5
+          },
+          {
+            "value": "18.72px",
+            "count": 2
+          },
+          {
+            "value": "32px",
+            "count": 1
+          }
+        ],
+        "fontWeights": [
+          {
+            "value": "400",
+            "count": 20
+          },
+          {
+            "value": "700",
+            "count": 9
+          }
+        ],
+        "fontFamilies": [
+          {
+            "value": "Times New Roman",
+            "count": 29
+          }
+        ],
+        "colorsFg": [
+          {
+            "value": "#000000",
+            "count": 29
+          }
+        ],
+        "colorsBg": [
+          {
+            "value": "#ffffff",
+            "count": 29
+          }
+        ],
+        "borderRadii": [
+          {
+            "value": "0px",
+            "count": 58
+          }
+        ],
+        "boxShadows": [],
+        "textShadows": [],
+        "spacing": [
+          {
+            "value": "padding-top:0px",
+            "count": 29
+          },
+          {
+            "value": "padding-bottom:0px",
+            "count": 29
+          },
+          {
+            "value": "margin-top:16px",
+            "count": 12
+          },
+          {
+            "value": "margin-bottom:16px",
+            "count": 12
+          },
+          {
+            "value": "margin-top:0px",
+            "count": 9
+          },
+          {
+            "value": "margin-bottom:0px",
+            "count": 9
+          },
+          {
+            "value": "margin-top:19.92px",
+            "count": 5
+          },
+          {
+            "value": "margin-bottom:19.92px",
+            "count": 5
+          },
+          {
+            "value": "margin-top:18.72px",
+            "count": 2
+          },
+          {
+            "value": "margin-bottom:18.72px",
+            "count": 2
+          },
+          {
+            "value": "margin-top:21.44px",
+            "count": 1
+          },
+          {
+            "value": "margin-bottom:21.44px",
+            "count": 1
+          }
+        ],
+        "lineHeights": [
+          {
+            "value": "normal",
+            "count": 29
+          }
+        ]
+      },
+      "contrast": {
+        "checked": 5,
+        "failures": [],
+        "failureCount": 0
+      },
+      "icons": {
+        "checked": 0,
+        "failures": [],
+        "failureCount": 0
+      },
+      "focus": {
+        "focusable": 0,
+        "checked": 0,
+        "withoutVisibleFocus": [],
+        "withoutVisibleFocusCount": 0,
+        "hasFocusVisibleRule": false,
+        "note": null
+      },
+      "emoji": {
+        "count": 0,
+        "samples": []
+      },
+      "glows": [],
+      "gradients": {
+        "text": [],
+        "fill": []
+      },
+      "textGrowth": {
+        "tested": 26,
+        "notGrowing": [],
+        "notGrowingCount": 0
+      },
+      "lineLength": [],
+      "alignment": [],
+      "placeholders": [],
+      "placeholderCount": 0,
+      "targets": {
+        "checked": 0,
+        "tooSmall": [],
+        "tooSmallCount": 0
+      },
+      "colorScheme": "normal",
+      "transitionAll": {
+        "count": 0,
+        "examples": []
+      },
+      "hasReducedMotionRule": false,
+      "inaccessibleSheets": 0,
+      "fonts": {
+        "status": "loaded",
+        "faces": [],
+        "sampledStacks": [
+          {
+            "family": "Times New Roman",
+            "faceAvailable": true
+          }
+        ]
+      },
+      "screenshots": {
+        "color": "/tmp/mfw-reaudit/390px.png",
+        "gray": "/tmp/mfw-reaudit/390px-gray.png"
+      },
+      "findings": [
+        {
+          "rule": "no-color-scheme",
+          "fix": [
+            62
+          ],
+          "severity": "warn",
+          "where": "390px",
+          "detail": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+          "count": 1
+        },
+        {
+          "rule": "no-reduced-motion",
+          "fix": [
+            63
+          ],
+          "severity": "warn",
+          "where": "390px",
+          "detail": "No prefers-reduced-motion alternative found",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "768px",
+      "width": 768,
+      "height": 1024,
+      "deviceScaleFactor": 1,
+      "device": null,
+      "safeArea": null,
+      "safeAreaNote": null,
+      "httpStatus": 200,
+      "httpOk": true,
+      "overflow": {
+        "horizontal": false,
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "overflowPx": 0
+      },
+      "hasViewportMeta": true,
+      "viewportMetaContent": "width=device-width, initial-scale=1",
+      "census": {
+        "fontSizes": [
+          {
+            "value": "16px",
+            "count": 21
+          },
+          {
+            "value": "24px",
+            "count": 5
+          },
+          {
+            "value": "18.72px",
+            "count": 2
+          },
+          {
+            "value": "32px",
+            "count": 1
+          }
+        ],
+        "fontWeights": [
+          {
+            "value": "400",
+            "count": 20
+          },
+          {
+            "value": "700",
+            "count": 9
+          }
+        ],
+        "fontFamilies": [
+          {
+            "value": "Times New Roman",
+            "count": 29
+          }
+        ],
+        "colorsFg": [
+          {
+            "value": "#000000",
+            "count": 29
+          }
+        ],
+        "colorsBg": [
+          {
+            "value": "#ffffff",
+            "count": 29
+          }
+        ],
+        "borderRadii": [
+          {
+            "value": "0px",
+            "count": 58
+          }
+        ],
+        "boxShadows": [],
+        "textShadows": [],
+        "spacing": [
+          {
+            "value": "padding-top:0px",
+            "count": 29
+          },
+          {
+            "value": "padding-bottom:0px",
+            "count": 29
+          },
+          {
+            "value": "margin-top:16px",
+            "count": 12
+          },
+          {
+            "value": "margin-bottom:16px",
+            "count": 12
+          },
+          {
+            "value": "margin-top:0px",
+            "count": 9
+          },
+          {
+            "value": "margin-bottom:0px",
+            "count": 9
+          },
+          {
+            "value": "margin-top:19.92px",
+            "count": 5
+          },
+          {
+            "value": "margin-bottom:19.92px",
+            "count": 5
+          },
+          {
+            "value": "margin-top:18.72px",
+            "count": 2
+          },
+          {
+            "value": "margin-bottom:18.72px",
+            "count": 2
+          },
+          {
+            "value": "margin-top:21.44px",
+            "count": 1
+          },
+          {
+            "value": "margin-bottom:21.44px",
+            "count": 1
+          }
+        ],
+        "lineHeights": [
+          {
+            "value": "normal",
+            "count": 29
+          }
+        ]
+      },
+      "contrast": {
+        "checked": 5,
+        "failures": [],
+        "failureCount": 0
+      },
+      "icons": {
+        "checked": 0,
+        "failures": [],
+        "failureCount": 0
+      },
+      "focus": {
+        "focusable": 0,
+        "checked": 0,
+        "withoutVisibleFocus": [],
+        "withoutVisibleFocusCount": 0,
+        "hasFocusVisibleRule": false,
+        "note": null
+      },
+      "emoji": {
+        "count": 0,
+        "samples": []
+      },
+      "glows": [],
+      "gradients": {
+        "text": [],
+        "fill": []
+      },
+      "textGrowth": {
+        "tested": 26,
+        "notGrowing": [],
+        "notGrowingCount": 0
+      },
+      "lineLength": [
+        {
+          "selector": "p:nth-of-type(1)",
+          "charsPerLine": 93,
+          "lines": 4,
+          "text": "You probably build websites and think your shit is special. You think your 13 me"
+        },
+        {
+          "selector": "p:nth-of-type(2)",
+          "charsPerLine": 114,
+          "lines": 4,
+          "text": "You. Are. Over-designing. Look at this shit. It's a motherfucking website. Why t"
+        },
+        {
+          "selector": "p:nth-of-type(4)",
+          "charsPerLine": 87,
+          "lines": 4,
+          "text": "This entire page weighs less than the gradient-meshed facebook logo on your fuck"
+        },
+        {
+          "selector": "p:nth-of-type(5)",
+          "charsPerLine": 79,
+          "lines": 3,
+          "text": "You dumbass. You thought you needed media queries to be responsive, but no. Resp"
+        },
+        {
+          "selector": "p:nth-of-type(6)",
+          "charsPerLine": 86,
+          "lines": 3,
+          "text": "Look at this shit. You can read it ... that is, if you can read, motherfucker. I"
+        },
+        {
+          "selector": "p:nth-of-type(7)",
+          "charsPerLine": 114,
+          "lines": 2,
+          "text": "It has content on the fucking screen. Your site has three bylines and link to yo"
+        },
+        {
+          "selector": "p:nth-of-type(8)",
+          "charsPerLine": 79,
+          "lines": 1,
+          "text": "Cross-browser compatibility? Load this motherfucker in IE6. I fucking dare you."
+        },
+        {
+          "selector": "p:nth-of-type(9)",
+          "charsPerLine": 106,
+          "lines": 3,
+          "text": "Like the man who's never grown out his beard has no idea what his true natural s"
+        }
+      ],
+      "alignment": [],
+      "placeholders": [],
+      "placeholderCount": 0,
+      "targets": {
+        "checked": 0,
+        "tooSmall": [],
+        "tooSmallCount": 0
+      },
+      "colorScheme": "normal",
+      "transitionAll": {
+        "count": 0,
+        "examples": []
+      },
+      "hasReducedMotionRule": false,
+      "inaccessibleSheets": 0,
+      "fonts": {
+        "status": "loaded",
+        "faces": [],
+        "sampledStacks": [
+          {
+            "family": "Times New Roman",
+            "faceAvailable": true
+          }
+        ]
+      },
+      "screenshots": {
+        "color": "/tmp/mfw-reaudit/768px.png",
+        "gray": "/tmp/mfw-reaudit/768px-gray.png"
+      },
+      "findings": [
+        {
+          "rule": "line-length",
+          "fix": [
+            27
+          ],
+          "severity": "warn",
+          "where": "768px",
+          "detail": "8 text block(s) over 75 characters per line (worst 114 chars/line, p:nth-of-type(7))",
+          "count": 8,
+          "examples": [
+            {
+              "selector": "p:nth-of-type(1)",
+              "charsPerLine": 93,
+              "lines": 4,
+              "text": "You probably build websites and think your shit is special. You think your 13 me"
+            },
+            {
+              "selector": "p:nth-of-type(2)",
+              "charsPerLine": 114,
+              "lines": 4,
+              "text": "You. Are. Over-designing. Look at this shit. It's a motherfucking website. Why t"
+            },
+            {
+              "selector": "p:nth-of-type(4)",
+              "charsPerLine": 87,
+              "lines": 4,
+              "text": "This entire page weighs less than the gradient-meshed facebook logo on your fuck"
+            },
+            {
+              "selector": "p:nth-of-type(5)",
+              "charsPerLine": 79,
+              "lines": 3,
+              "text": "You dumbass. You thought you needed media queries to be responsive, but no. Resp"
+            },
+            {
+              "selector": "p:nth-of-type(6)",
+              "charsPerLine": 86,
+              "lines": 3,
+              "text": "Look at this shit. You can read it ... that is, if you can read, motherfucker. I"
+            }
+          ]
+        },
+        {
+          "rule": "no-color-scheme",
+          "fix": [
+            62
+          ],
+          "severity": "warn",
+          "where": "768px",
+          "detail": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+          "count": 1
+        },
+        {
+          "rule": "no-reduced-motion",
+          "fix": [
+            63
+          ],
+          "severity": "warn",
+          "where": "768px",
+          "detail": "No prefers-reduced-motion alternative found",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "1280px",
+      "width": 1280,
+      "height": 900,
+      "deviceScaleFactor": 1,
+      "device": null,
+      "safeArea": null,
+      "safeAreaNote": null,
+      "httpStatus": 200,
+      "httpOk": true,
+      "overflow": {
+        "horizontal": false,
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "overflowPx": 0
+      },
+      "hasViewportMeta": true,
+      "viewportMetaContent": "width=device-width, initial-scale=1",
+      "census": {
+        "fontSizes": [
+          {
+            "value": "16px",
+            "count": 21
+          },
+          {
+            "value": "24px",
+            "count": 5
+          },
+          {
+            "value": "18.72px",
+            "count": 2
+          },
+          {
+            "value": "32px",
+            "count": 1
+          }
+        ],
+        "fontWeights": [
+          {
+            "value": "400",
+            "count": 20
+          },
+          {
+            "value": "700",
+            "count": 9
+          }
+        ],
+        "fontFamilies": [
+          {
+            "value": "Times New Roman",
+            "count": 29
+          }
+        ],
+        "colorsFg": [
+          {
+            "value": "#000000",
+            "count": 29
+          }
+        ],
+        "colorsBg": [
+          {
+            "value": "#ffffff",
+            "count": 29
+          }
+        ],
+        "borderRadii": [
+          {
+            "value": "0px",
+            "count": 58
+          }
+        ],
+        "boxShadows": [],
+        "textShadows": [],
+        "spacing": [
+          {
+            "value": "padding-top:0px",
+            "count": 29
+          },
+          {
+            "value": "padding-bottom:0px",
+            "count": 29
+          },
+          {
+            "value": "margin-top:16px",
+            "count": 12
+          },
+          {
+            "value": "margin-bottom:16px",
+            "count": 12
+          },
+          {
+            "value": "margin-top:0px",
+            "count": 9
+          },
+          {
+            "value": "margin-bottom:0px",
+            "count": 9
+          },
+          {
+            "value": "margin-top:19.92px",
+            "count": 5
+          },
+          {
+            "value": "margin-bottom:19.92px",
+            "count": 5
+          },
+          {
+            "value": "margin-top:18.72px",
+            "count": 2
+          },
+          {
+            "value": "margin-bottom:18.72px",
+            "count": 2
+          },
+          {
+            "value": "margin-top:21.44px",
+            "count": 1
+          },
+          {
+            "value": "margin-bottom:21.44px",
+            "count": 1
+          }
+        ],
+        "lineHeights": [
+          {
+            "value": "normal",
+            "count": 29
+          }
+        ]
+      },
+      "contrast": {
+        "checked": 5,
+        "failures": [],
+        "failureCount": 0
+      },
+      "icons": {
+        "checked": 0,
+        "failures": [],
+        "failureCount": 0
+      },
+      "focus": {
+        "focusable": 0,
+        "checked": 0,
+        "withoutVisibleFocus": [],
+        "withoutVisibleFocusCount": 0,
+        "hasFocusVisibleRule": false,
+        "note": null
+      },
+      "emoji": {
+        "count": 0,
+        "samples": []
+      },
+      "glows": [],
+      "gradients": {
+        "text": [],
+        "fill": []
+      },
+      "textGrowth": {
+        "tested": 26,
+        "notGrowing": [],
+        "notGrowingCount": 0
+      },
+      "lineLength": [
+        {
+          "selector": "p:nth-of-type(1)",
+          "charsPerLine": 186,
+          "lines": 2,
+          "text": "You probably build websites and think your shit is special. You think your 13 me"
+        },
+        {
+          "selector": "li:nth-of-type(5)",
+          "charsPerLine": 119,
+          "lines": 1,
+          "text": "Shit's legible and gets your fucking point across (if you had one instead of jus"
+        },
+        {
+          "selector": "p:nth-of-type(2)",
+          "charsPerLine": 152,
+          "lines": 3,
+          "text": "You. Are. Over-designing. Look at this shit. It's a motherfucking website. Why t"
+        },
+        {
+          "selector": "p:nth-of-type(4)",
+          "charsPerLine": 174,
+          "lines": 2,
+          "text": "This entire page weighs less than the gradient-meshed facebook logo on your fuck"
+        },
+        {
+          "selector": "p:nth-of-type(5)",
+          "charsPerLine": 119,
+          "lines": 2,
+          "text": "You dumbass. You thought you needed media queries to be responsive, but no. Resp"
+        },
+        {
+          "selector": "p:nth-of-type(6)",
+          "charsPerLine": 129,
+          "lines": 2,
+          "text": "Look at this shit. You can read it ... that is, if you can read, motherfucker. I"
+        },
+        {
+          "selector": "p:nth-of-type(7)",
+          "charsPerLine": 114,
+          "lines": 2,
+          "text": "It has content on the fucking screen. Your site has three bylines and link to yo"
+        },
+        {
+          "selector": "p:nth-of-type(8)",
+          "charsPerLine": 79,
+          "lines": 1,
+          "text": "Cross-browser compatibility? Load this motherfucker in IE6. I fucking dare you."
+        },
+        {
+          "selector": "p:nth-of-type(9)",
+          "charsPerLine": 159,
+          "lines": 2,
+          "text": "Like the man who's never grown out his beard has no idea what his true natural s"
+        }
+      ],
+      "alignment": [],
+      "placeholders": [],
+      "placeholderCount": 0,
+      "targets": {
+        "checked": 0,
+        "tooSmall": [],
+        "tooSmallCount": 0,
+        "skipped": "desktop viewport"
+      },
+      "colorScheme": "normal",
+      "transitionAll": {
+        "count": 0,
+        "examples": []
+      },
+      "hasReducedMotionRule": false,
+      "inaccessibleSheets": 0,
+      "fonts": {
+        "status": "loaded",
+        "faces": [],
+        "sampledStacks": [
+          {
+            "family": "Times New Roman",
+            "faceAvailable": true
+          }
+        ]
+      },
+      "screenshots": {
+        "color": "/tmp/mfw-reaudit/1280px.png",
+        "gray": "/tmp/mfw-reaudit/1280px-gray.png"
+      },
+      "findings": [
+        {
+          "rule": "line-length",
+          "fix": [
+            27
+          ],
+          "severity": "warn",
+          "where": "1280px",
+          "detail": "9 text block(s) over 75 characters per line (worst 186 chars/line, p:nth-of-type(1))",
+          "count": 9,
+          "examples": [
+            {
+              "selector": "p:nth-of-type(1)",
+              "charsPerLine": 186,
+              "lines": 2,
+              "text": "You probably build websites and think your shit is special. You think your 13 me"
+            },
+            {
+              "selector": "li:nth-of-type(5)",
+              "charsPerLine": 119,
+              "lines": 1,
+              "text": "Shit's legible and gets your fucking point across (if you had one instead of jus"
+            },
+            {
+              "selector": "p:nth-of-type(2)",
+              "charsPerLine": 152,
+              "lines": 3,
+              "text": "You. Are. Over-designing. Look at this shit. It's a motherfucking website. Why t"
+            },
+            {
+              "selector": "p:nth-of-type(4)",
+              "charsPerLine": 174,
+              "lines": 2,
+              "text": "This entire page weighs less than the gradient-meshed facebook logo on your fuck"
+            },
+            {
+              "selector": "p:nth-of-type(5)",
+              "charsPerLine": 119,
+              "lines": 2,
+              "text": "You dumbass. You thought you needed media queries to be responsive, but no. Resp"
+            }
+          ]
+        },
+        {
+          "rule": "no-color-scheme",
+          "fix": [
+            62
+          ],
+          "severity": "warn",
+          "where": "1280px",
+          "detail": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+          "count": 1
+        },
+        {
+          "rule": "no-reduced-motion",
+          "fix": [
+            63
+          ],
+          "severity": "warn",
+          "where": "1280px",
+          "detail": "No prefers-reduced-motion alternative found",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "rule": "no-color-scheme",
+      "fix": [
+        62
+      ],
+      "severity": "warn",
+      "where": "390px",
+      "detail": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+      "count": 1
+    },
+    {
+      "rule": "no-reduced-motion",
+      "fix": [
+        63
+      ],
+      "severity": "warn",
+      "where": "390px",
+      "detail": "No prefers-reduced-motion alternative found",
+      "count": 1
+    },
+    {
+      "rule": "line-length",
+      "fix": [
+        27
+      ],
+      "severity": "warn",
+      "where": "768px",
+      "detail": "8 text block(s) over 75 characters per line (worst 114 chars/line, p:nth-of-type(7))",
+      "count": 8,
+      "examples": [
+        {
+          "selector": "p:nth-of-type(1)",
+          "charsPerLine": 93,
+          "lines": 4,
+          "text": "You probably build websites and think your shit is special. You think your 13 me"
+        },
+        {
+          "selector": "p:nth-of-type(2)",
+          "charsPerLine": 114,
+          "lines": 4,
+          "text": "You. Are. Over-designing. Look at this shit. It's a motherfucking website. Why t"
+        },
+        {
+          "selector": "p:nth-of-type(4)",
+          "charsPerLine": 87,
+          "lines": 4,
+          "text": "This entire page weighs less than the gradient-meshed facebook logo on your fuck"
+        },
+        {
+          "selector": "p:nth-of-type(5)",
+          "charsPerLine": 79,
+          "lines": 3,
+          "text": "You dumbass. You thought you needed media queries to be responsive, but no. Resp"
+        },
+        {
+          "selector": "p:nth-of-type(6)",
+          "charsPerLine": 86,
+          "lines": 3,
+          "text": "Look at this shit. You can read it ... that is, if you can read, motherfucker. I"
+        }
+      ]
+    },
+    {
+      "rule": "no-color-scheme",
+      "fix": [
+        62
+      ],
+      "severity": "warn",
+      "where": "768px",
+      "detail": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+      "count": 1
+    },
+    {
+      "rule": "no-reduced-motion",
+      "fix": [
+        63
+      ],
+      "severity": "warn",
+      "where": "768px",
+      "detail": "No prefers-reduced-motion alternative found",
+      "count": 1
+    },
+    {
+      "rule": "line-length",
+      "fix": [
+        27
+      ],
+      "severity": "warn",
+      "where": "1280px",
+      "detail": "9 text block(s) over 75 characters per line (worst 186 chars/line, p:nth-of-type(1))",
+      "count": 9,
+      "examples": [
+        {
+          "selector": "p:nth-of-type(1)",
+          "charsPerLine": 186,
+          "lines": 2,
+          "text": "You probably build websites and think your shit is special. You think your 13 me"
+        },
+        {
+          "selector": "li:nth-of-type(5)",
+          "charsPerLine": 119,
+          "lines": 1,
+          "text": "Shit's legible and gets your fucking point across (if you had one instead of jus"
+        },
+        {
+          "selector": "p:nth-of-type(2)",
+          "charsPerLine": 152,
+          "lines": 3,
+          "text": "You. Are. Over-designing. Look at this shit. It's a motherfucking website. Why t"
+        },
+        {
+          "selector": "p:nth-of-type(4)",
+          "charsPerLine": 174,
+          "lines": 2,
+          "text": "This entire page weighs less than the gradient-meshed facebook logo on your fuck"
+        },
+        {
+          "selector": "p:nth-of-type(5)",
+          "charsPerLine": 119,
+          "lines": 2,
+          "text": "You dumbass. You thought you needed media queries to be responsive, but no. Resp"
+        }
+      ]
+    },
+    {
+      "rule": "no-color-scheme",
+      "fix": [
+        62
+      ],
+      "severity": "warn",
+      "where": "1280px",
+      "detail": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+      "count": 1
+    },
+    {
+      "rule": "no-reduced-motion",
+      "fix": [
+        63
+      ],
+      "severity": "warn",
+      "where": "1280px",
+      "detail": "No prefers-reduced-motion alternative found",
+      "count": 1
+    }
+  ]
+}

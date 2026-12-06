@@ -1,0 +1,46 @@
+# Unslop audit — minimal GitHub Action.
+# Scans the given paths with the repo's own scripts and fails the run when
+# the score is below the threshold. No dependencies beyond `python3`.
+# Usage in a workflow:
+#   - uses: pkok1099/unslop@main
+#     with:
+#       paths: src/
+#       min-score: 60
+name: "Unslop audit"
+description: "Scan source for UI slop and score it 0-100 with the Unslop skill's own scripts"
+author: "unslop-perfected"
+
+inputs:
+  paths:
+    description: "Files or directories to scan and score (space-separated)"
+    required: false
+    default: "."
+  min-score:
+    description: "Fail the run when the score is below this (unslop-score.py --min-score)"
+    required: false
+    default: "0"
+  allow:
+    description: "Comma-separated rule ids to skip (forwarded to both scripts as --allow)"
+    required: false
+    default: ""
+
+runs:
+  using: "composite"
+  steps:
+    - name: "Scan for slop (GitHub annotations)"
+      shell: bash
+      run: |
+        python3 "$GITHUB_ACTION_PATH/skills/unslop-design/scripts/slop-scan.py" \
+          --github ${{ inputs.allow != '' && format('--allow {0}', inputs.allow) || '' }} \
+          ${{ inputs.paths }}
+    - name: "Score 0-100"
+      shell: bash
+      run: |
+        python3 "$GITHUB_ACTION_PATH/skills/unslop-design/scripts/unslop-score.py" \
+          --min-score ${{ inputs.min-score }} \
+          ${{ inputs.allow != '' && format('--allow {0}', inputs.allow) || '' }} \
+          ${{ inputs.paths }}
+
+branding:
+  icon: "check-circle"
+  color: "green"

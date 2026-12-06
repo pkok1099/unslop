@@ -1,0 +1,83 @@
+{
+  "tool": "unslop-score.py",
+  "version": "1.0.0",
+  "score": 90,
+  "paths": [],
+  "total_hits": 23,
+  "points_lost": 10.0,
+  "rules": [
+    {
+      "rule": "line-length",
+      "fix": [
+        27
+      ],
+      "category": "type",
+      "hits": 17,
+      "weight": 1,
+      "cap": 4,
+      "points_lost": 4,
+      "examples": [
+        {
+          "message": "8 text block(s) over 75 characters per line (worst 114 chars/line, p:nth-of-type(7))",
+          "where": "768px"
+        },
+        {
+          "message": "9 text block(s) over 75 characters per line (worst 186 chars/line, p:nth-of-type(1))",
+          "where": "1280px"
+        }
+      ]
+    },
+    {
+      "rule": "no-color-scheme",
+      "fix": [
+        62
+      ],
+      "category": "layout",
+      "hits": 3,
+      "weight": 2,
+      "cap": 4,
+      "points_lost": 3,
+      "examples": [
+        {
+          "message": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+          "where": "390px"
+        },
+        {
+          "message": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+          "where": "768px"
+        },
+        {
+          "message": "No color-scheme set; native controls and scrollbars do not follow dark mode",
+          "where": "1280px"
+        }
+      ]
+    },
+    {
+      "rule": "no-reduced-motion",
+      "fix": [
+        63
+      ],
+      "category": "layout",
+      "hits": 3,
+      "weight": 2,
+      "cap": 4,
+      "points_lost": 3,
+      "examples": [
+        {
+          "message": "No prefers-reduced-motion alternative found",
+          "where": "390px"
+        },
+        {
+          "message": "No prefers-reduced-motion alternative found",
+          "where": "768px"
+        },
+        {
+          "message": "No prefers-reduced-motion alternative found",
+          "where": "1280px"
+        }
+      ]
+    }
+  ],
+  "allowed": [],
+  "unknown_rules": []
+}
